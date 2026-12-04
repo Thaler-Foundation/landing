@@ -1,15 +1,11 @@
 import { VaultsStrip } from '@/components/landing/VaultsStrip';
 import config from '@/config';
-import { getAnalytics, getApyPct } from '@/lib/analytics';
 import { poppins } from '@/lib/fonts';
 import { cn } from '@/lib/utils/cn';
 
-const FALLBACK = { A: 11, B: 13, C: 16 } as const;
+const RETURNS = [11, 13, 16];
 
-export async function VaultsSection() {
-  const data = await getAnalytics();
-  const returns = (['A', 'B', 'C'] as const).map((mode) => getApyPct(data, mode) ?? FALLBACK[mode]);
-
+export function VaultsSection() {
   return (
     <section className={cn(poppins.className, 'flex justify-center py-12 text-white md:py-28')}>
       <div className="w-full max-w-7xl px-6 sm:px-8" data-reveal="scale">
@@ -22,7 +18,7 @@ export async function VaultsSection() {
           and on-chain policies.
         </p>
         <div className="mt-10">
-          <VaultsStrip returns={returns} />
+          <VaultsStrip returns={RETURNS} />
         </div>
         <p className="mt-4 text-sm text-white/60">
           *Terms and conditions apply.{' '}
