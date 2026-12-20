@@ -36,14 +36,6 @@ const nextConfig = {
   allowedDevOrigins: ['*.ngrok-free.app'],
   turbopack: {},
   serverExternalPackages: ['pino-pretty', 'encoding', 'fs', 'net', 'tls'],
-  images: {
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: '**',
-      },
-    ],
-  },
 
   async headers() {
     return [
