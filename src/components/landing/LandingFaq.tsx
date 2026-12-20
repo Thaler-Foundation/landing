@@ -30,7 +30,7 @@ export const LANDING_FAQS: FaqItem[] = [
   {
     question: 'How do I claim my yield?',
     answer:
-      'Claim manually whenever it suits you, or schedule automatic claims on a weekly or monthly basis. Each claim settles to your wallet in full or not at all, so what you confirm is exactly what you receive.',
+      'Thaler collects your yield every 4 weeks, after an 11% service fee. It is paid in SOL to your Thaler wallet or goes back into your vault.',
   },
   {
     question: 'What is the floor yield?',
